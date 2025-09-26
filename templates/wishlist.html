@@ -23,7 +23,7 @@
                 {% for pid, item in wishlist_items %}
                 <li>
                     <!-- If you want the image clickable, wrap in an <a> -->
-                    <a href="{% url 'add_to_wishlist' item.id %}">
+                
                         <img class="limlight-image" src="{{ item.image }}" alt="{{ item.name }}" />
                     </a>
 
